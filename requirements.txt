@@ -1,9 +1,14 @@
+alembic
 fastapi
 uvicorn
 sqlalchemy
 psycopg2-binary
 python-dotenv
 pydantic[email]
+geoalchemy2
+shapely
 boto3
 python-jose[cryptography]
 passlib[bcrypt]
+python-multipart
+bcrypt==4.0.1

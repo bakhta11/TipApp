@@ -1,16 +1,18 @@
 from pydantic import BaseModel
+from uuid import UUID
+
 
 class TipCreate(BaseModel):
-    receiver_id: int
+    receiver_id: UUID
     amount: float
 
 
 class TipResponse(BaseModel):
-    id: int
-    sender_id: int
-    receiver_id: int
+    id: UUID
+    sender_id: UUID
+    receiver_id: UUID
     amount: float
     status: str
 
     class Config:
-        from_attributes = True  # ✅ Pydantic v2 fix
+        from_attributes = True
